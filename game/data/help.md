@@ -1,4 +1,4 @@
-   # ShapeLine v1.0.0
+# ShapeLine v1.0.0
 
 ¡Hola a todos! **OneSide Studios**
 Agradece la compra/obtención de este juego
